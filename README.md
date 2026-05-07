@@ -1,7 +1,7 @@
-- 😄你好，我是科岩
-- 👨‍💻14年嵌入式工程师
-- 🎯8年物联网公司联合创始人兼嵌入式部门总监
-- 🔒解决各类嵌入式设备联网时的安全问题，公司经营已超10年，估值数亿RMB
-- 📖知识博主，自媒体【科岩成果】，独立开发嵌入式体系课程
-- 📫[科岩成果的主页](https://keyanchengguo.feishu.cn/docx/WVcYdqvMUoDZckxNmtnc3PQRn3g)
-- 📈[跟我学嵌入式](https://item.taobao.com/item.htm?id=777926117790)
+- 😄 你好，我是科岩
+- 👨‍💻 14年嵌入式工程师
+- 🎯 8年物联网公司联合创始人兼嵌入式部门总监
+- 🔒 解决各类嵌入式设备联网时的安全问题，公司经营已超10年，估值数亿RMB
+- 📖 知识博主，自媒体【科岩成果】，独立开发嵌入式体系课程
+- 📫 [科岩成果的主页](https://keyanchengguo.feishu.cn/docx/WVcYdqvMUoDZckxNmtnc3PQRn3g)
+- 📈 [跟我学嵌入式](https://item.taobao.com/item.htm?id=777926117790) 10年陪跑，有问必答
